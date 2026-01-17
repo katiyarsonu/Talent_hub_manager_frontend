@@ -4,6 +4,7 @@ import { Link, useNavigate } from 'react-router-dom';
 import { useAuth } from '../context/AuthContext';
 import { validateEmail, validatePassword } from '../utils/validation';
 import toast from 'react-hot-toast';
+import { Link } from "react-router-dom";
 
 const Login = () => {
   const [formData, setFormData] = useState({
@@ -153,9 +154,16 @@ const Login = () => {
                 />
                 <span className="ml-2 text-sm text-gray-700">Remember me</span>
               </label>
-              <a href="#" className="text-sm font-medium text-blue-600 hover:text-blue-700">
+              {/* <a href="#" className="text-sm font-medium text-blue-600 hover:text-blue-700">
                 Forgot password?
-              </a>
+              </a> */}
+
+              <Link
+  to="/register"
+  className="text-sm font-medium text-blue-600 hover:text-blue-700"
+>
+  Register
+</Link>
             </div>
 
             {/* Submit Button */}

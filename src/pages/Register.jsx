@@ -4,7 +4,7 @@ import { Link, useNavigate } from 'react-router-dom';
 import { useAuth } from '../context/AuthContext';
 import { validateEmail, validatePassword, validateName } from '../utils/validation';
 import toast from 'react-hot-toast';
-
+import { Link } from "react-router-dom";
 const Register = () => {
   const [formData, setFormData] = useState({
     name: '',
@@ -344,13 +344,27 @@ const Register = () => {
               />
               <label htmlFor="terms" className="ml-3 text-sm text-gray-700 cursor-pointer">
                 I agree to the{' '}
-                <a href="#" className="font-medium text-blue-600 hover:text-blue-700">
+                {/* <a href="#" className="font-medium text-blue-600 hover:text-blue-700">
                   Terms of Service
-                </a>{' '}
+                </a> */}
+                <Link
+  to="/"
+  className="font-medium text-blue-600 hover:text-blue-700"
+>
+  Terms of Service
+</Link>
+                {' '}
                 and{' '}
-                <a href="#" className="font-medium text-blue-600 hover:text-blue-700">
+                {/* <a href="#" className="font-medium text-blue-600 hover:text-blue-700">
                   Privacy Policy
-                </a>
+                </a> */}
+<Link
+  to="/"
+  className="font-medium text-blue-600 hover:text-blue-700"
+>
+  Privacy Policy
+</Link>
+
               </label>
             </div>
 
