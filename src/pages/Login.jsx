@@ -4,7 +4,6 @@ import { Link, useNavigate } from 'react-router-dom';
 import { useAuth } from '../context/AuthContext';
 import { validateEmail, validatePassword } from '../utils/validation';
 import toast from 'react-hot-toast';
-import { Link } from "react-router-dom";
 
 const Login = () => {
   const [formData, setFormData] = useState({
@@ -162,7 +161,7 @@ const Login = () => {
   to="/register"
   className="text-sm font-medium text-blue-600 hover:text-blue-700"
 >
-  Register
+  Forgot Password
 </Link>
             </div>
 

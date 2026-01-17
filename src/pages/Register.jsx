@@ -4,7 +4,7 @@ import { Link, useNavigate } from 'react-router-dom';
 import { useAuth } from '../context/AuthContext';
 import { validateEmail, validatePassword, validateName } from '../utils/validation';
 import toast from 'react-hot-toast';
-import { Link } from "react-router-dom";
+
 const Register = () => {
   const [formData, setFormData] = useState({
     name: '',
